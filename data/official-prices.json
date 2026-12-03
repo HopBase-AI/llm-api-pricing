@@ -1,7 +1,7 @@
 {
   "description": "Official list prices (USD) for models in the HopBase public catalog.",
   "source": "https://api.hop-base.com/api/v1/models/pricing",
-  "fetched_at": "2026-11-10T02:59:09.486Z",
+  "fetched_at": "2026-12-03T09:42:18.016Z",
   "currency": "USD",
   "models": [
     {
@@ -427,9 +427,45 @@
       "category": "chat",
       "unit": "1M tokens",
       "official": {
-        "input": 2,
-        "cached_input": 0.1,
-        "output": 10
+        "input": 4,
+        "cached_input": 0.2,
+        "output": 20
+      }
+    },
+    {
+      "id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "family": "Google Gemini",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 4,
+        "cached_input": 0.2,
+        "output": 20
+      }
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "family": "Google Gemini",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 1.5,
+        "cached_input": 0.075,
+        "output": 7.5
+      }
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "family": "Google Gemini",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 3,
+        "cached_input": 0.15,
+        "output": 15
       }
     },
     {
@@ -773,6 +809,43 @@
       }
     },
     {
+      "id": "midjourney-niji-7",
+      "name": "Midjourney Niji 7",
+      "family": "Midjourney",
+      "category": "image",
+      "unit": "image",
+      "official": {
+        "image": {
+          "img_1k": 0.04411765
+        }
+      }
+    },
+    {
+      "id": "midjourney-v7",
+      "name": "Midjourney v7",
+      "family": "Midjourney",
+      "category": "image",
+      "unit": "image",
+      "official": {
+        "image": {
+          "img_1k": 0.04411765
+        }
+      }
+    },
+    {
+      "id": "midjourney-v8-1",
+      "name": "Midjourney v8.1",
+      "family": "Midjourney",
+      "category": "image",
+      "unit": "image",
+      "official": {
+        "image": {
+          "img_1k": 0.04411765,
+          "img_2k": 0.05588235
+        }
+      }
+    },
+    {
       "id": "midjourney-v8-2",
       "name": "Midjourney v8.2",
       "family": "Midjourney",
@@ -780,8 +853,8 @@
       "unit": "image",
       "official": {
         "image": {
-          "img_1k": 0.00666667,
-          "img_2k": 0.01083333
+          "img_1k": 0.04411765,
+          "img_2k": 0.05588235
         }
       }
     },
@@ -1571,6 +1644,42 @@
       }
     },
     {
+      "id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "family": "OpenAI GPT / Codex",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 8,
+        "cached_input": 0.4,
+        "output": 40,
+        "long_context": {
+          "threshold": 272000,
+          "input_multiplier": 2,
+          "cached_multiplier": 2,
+          "output_multiplier": 1.5
+        }
+      }
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "family": "OpenAI GPT / Codex",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 2,
+        "cached_input": 0.1,
+        "output": 10,
+        "long_context": {
+          "threshold": 272000,
+          "input_multiplier": 2,
+          "cached_multiplier": 2,
+          "output_multiplier": 1.5
+        }
+      }
+    },
+    {
       "id": "gpt-image-2",
       "name": "GPT Image 2",
       "family": "OpenAI Image",
@@ -1822,21 +1931,39 @@
       }
     },
     {
-      "id": "qwen3.7-flash",
-      "name": "Qwen3.7 Flash",
-      "family": "Alibaba Qwen",
+      "id": "kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "family": "Other",
       "category": "chat",
       "unit": "1M tokens",
       "official": {
-        "input": 0.029411764705882356,
-        "cached_input": 0.0058823529411764705,
-        "output": 0.11764705882352942,
-        "long_context": {
-          "threshold": 32768,
-          "input_multiplier": 3,
-          "cached_multiplier": 3,
-          "output_multiplier": 3
-        }
+        "input": 2,
+        "cached_input": 0.2,
+        "output": 10
+      }
+    },
+    {
+      "id": "muse-wonder-1.0",
+      "name": "Muse Wonder 1.0",
+      "family": "Other",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 4,
+        "cached_input": 0.2,
+        "output": 20
+      }
+    },
+    {
+      "id": "muse-wonder-full-1.0",
+      "name": "Muse Wonder Full 1.0",
+      "family": "Other",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 4,
+        "cached_input": 0.2,
+        "output": 20
       }
     },
     {
@@ -1891,6 +2018,18 @@
         "input": 1.7647058823529411,
         "cached_input": 0.22058823529411764,
         "output": 5.294117647058823
+      }
+    },
+    {
+      "id": "qwen4-max",
+      "name": "Qwen4 Max",
+      "family": "Alibaba Qwen",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 1.4705882352941175,
+        "cached_input": 0.07352941176470588,
+        "output": 4.411764705882353
       }
     },
     {
@@ -1952,8 +2091,25 @@
           "1080p_with_ref": 6.765,
           "480p_no_ref": 10.294,
           "480p_with_ref": 6.176,
+          "4k_no_ref": 4.559,
+          "4k_with_ref": 2.794,
           "720p_no_ref": 10.294,
           "720p_with_ref": 6.176
+        }
+      }
+    },
+    {
+      "id": "doubao-seedance-2-5-flash-261115-a",
+      "name": "Seedance 2.5 Flash (Doubao 261115-a)",
+      "family": "ByteDance Seedance",
+      "category": "video",
+      "unit": "1M video tokens",
+      "official": {
+        "video_tokens": {
+          "480p_no_ref": 6.765,
+          "480p_with_ref": 4.118,
+          "720p_no_ref": 6.765,
+          "720p_with_ref": 4.118
         }
       }
     },
@@ -1973,6 +2129,21 @@
           "4k_with_ref": 2.4,
           "720p_no_ref": 7,
           "720p_with_ref": 4.3
+        }
+      }
+    },
+    {
+      "id": "dreamina-seedance-2-0-260128-sr",
+      "name": "Seedance 2.0 Super-Resolution",
+      "family": "ByteDance Seedance",
+      "category": "video",
+      "unit": "second",
+      "official": {
+        "video_tokens": {
+          "1080p_per_second": 0.25441176,
+          "1080p_with_ref_per_second": 0.15882353,
+          "4k_per_second": 0.72058824,
+          "4k_with_ref_per_second": 0.44117647
         }
       }
     },
@@ -2018,23 +2189,40 @@
           "1080p_with_ref": 7,
           "480p_no_ref": 10.7,
           "480p_with_ref": 6.4,
+          "4k_no_ref": 4.7,
+          "4k_with_ref": 2.9,
           "720p_no_ref": 10.7,
           "720p_with_ref": 6.4
         }
       }
     },
     {
-      "id": "grok-imagine-video-1.5",
-      "name": "Grok Imagine Video 1.5",
-      "family": "xAI Grok",
+      "id": "dreamina-seedance-2-5-260628-sr",
+      "name": "Seedance 2.5 Super-Resolution",
+      "family": "ByteDance Seedance",
       "category": "video",
       "unit": "second",
       "official": {
         "video_tokens": {
-          "1080p_per_second": 0.25,
-          "480p_per_second": 0.08,
-          "720p_per_second": 0.14,
-          "reference_image": 0.01
+          "1080p_per_second": 0.38044118,
+          "1080p_with_ref_per_second": 0.23235294,
+          "4k_per_second": 1.03044118,
+          "4k_with_ref_per_second": 0.62441176
+        }
+      }
+    },
+    {
+      "id": "dreamina-seedance-2-5-flash-261115",
+      "name": "Seedance 2.5 Flash (Overseas)",
+      "family": "ByteDance Seedance",
+      "category": "video",
+      "unit": "1M video tokens",
+      "official": {
+        "video_tokens": {
+          "480p_no_ref": 7,
+          "480p_with_ref": 4.3,
+          "720p_no_ref": 7,
+          "720p_with_ref": 4.3
         }
       }
     },
@@ -2043,7 +2231,7 @@
       "name": "Seedream 4.5",
       "family": "ByteDance Seedream",
       "category": "image",
-      "unit": "1M tokens",
+      "unit": "image",
       "official": {
         "image": {
           "gt_261w": 0.04,
@@ -2056,7 +2244,7 @@
       "name": "Seedream 5.0 Lite",
       "family": "ByteDance Seedream",
       "category": "image",
-      "unit": "1M tokens",
+      "unit": "image",
       "official": {
         "image": {
           "gt_261w": 0.035,
@@ -2069,7 +2257,7 @@
       "name": "Seedream 5.0 Pro",
       "family": "ByteDance Seedream",
       "category": "image",
-      "unit": "1M tokens",
+      "unit": "image",
       "official": {
         "image": {
           "gt_261w": 0.09,
@@ -2078,6 +2266,40 @@
           "layer_le_261w": 0.0225,
           "le_261w": 0.045
         }
+      }
+    },
+    {
+      "id": "seedream-5-5",
+      "name": "Seedream 5.5",
+      "family": "ByteDance Seedream",
+      "category": "image",
+      "unit": "image",
+      "official": {
+        "image": {
+          "gt_261w": 0.035,
+          "input_reference": 0.008,
+          "le_261w": 0.02
+        }
+      }
+    },
+    {
+      "id": "jev-1.13.0",
+      "name": "Jev 1.13",
+      "family": "Other",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 0.04632352941176471
+      }
+    },
+    {
+      "id": "jev-1.14.0",
+      "name": "Jev 1.14",
+      "family": "Other",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 0.04632352941176471
       }
     }
   ]
