@@ -1,7 +1,7 @@
 {
   "description": "Official list prices (USD) for models in the HopBase public catalog.",
   "source": "https://api.hop-base.com/api/v1/models/pricing",
-  "fetched_at": "2026-12-03T09:42:18.016Z",
+  "fetched_at": "2026-12-04T03:27:31.412Z",
   "currency": "USD",
   "models": [
     {
@@ -591,6 +591,21 @@
       }
     },
     {
+      "id": "kling-image-v4",
+      "name": "Kling Image 4.0",
+      "family": "Kuaishou Kling",
+      "category": "image",
+      "unit": "image",
+      "official": {
+        "image": {
+          "img_2k": 0.05882353,
+          "img_4k": 0.08823529,
+          "img_8k": 0.14705882,
+          "input_reference": 0.00294118
+        }
+      }
+    },
+    {
       "id": "kling-lip-sync",
       "name": "Kling Lip Sync",
       "family": "Kuaishou Kling",
@@ -805,6 +820,19 @@
           "1080p_silent_noref": 0.22058824,
           "720p_audio_noref": 0.14705882,
           "720p_silent_noref": 0.14705882
+        }
+      }
+    },
+    {
+      "id": "kling-v4-flash",
+      "name": "Kling 4.0 Flash",
+      "family": "Kuaishou Kling",
+      "category": "video",
+      "unit": "second",
+      "official": {
+        "video_tokens": {
+          "720p_audio_noref": 0.08823529,
+          "720p_silent_noref": 0.08823529
         }
       }
     },
@@ -1227,6 +1255,18 @@
         "input": 1.131,
         "cached_input": 0.283,
         "output": 3.957
+      }
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "family": "Zhipu GLM",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 1.4,
+        "cached_input": 0.26,
+        "output": 4.4
       }
     },
     {
@@ -1943,6 +1983,18 @@
       }
     },
     {
+      "id": "minimax-m4",
+      "name": "MiniMax-M4",
+      "family": "MiniMax",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 0.8,
+        "cached_input": 0.05,
+        "output": 3.1
+      }
+    },
+    {
       "id": "muse-wonder-1.0",
       "name": "Muse Wonder 1.0",
       "family": "Other",
@@ -2236,6 +2288,19 @@
         "image": {
           "gt_261w": 0.04,
           "le_261w": 0.04
+        }
+      }
+    },
+    {
+      "id": "seedream-5-0-flash",
+      "name": "Seedream 5.0 Flash",
+      "family": "ByteDance Seedream",
+      "category": "image",
+      "unit": "image",
+      "official": {
+        "image": {
+          "gt_261w": 0.018,
+          "le_261w": 0.018
         }
       }
     },

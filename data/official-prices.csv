@@ -70,6 +70,10 @@ kling-image-v3,Kling Image 3.0,Kuaishou Kling,image,image,img_2k,,,,,,,0.0294117
 kling-image-v3-omni,Kling Image 3.0 Omni,Kuaishou Kling,image,image,img_1k,,,,,,,0.02941176
 kling-image-v3-omni,Kling Image 3.0 Omni,Kuaishou Kling,image,image,img_2k,,,,,,,0.02941176
 kling-image-v3-omni,Kling Image 3.0 Omni,Kuaishou Kling,image,image,img_4k,,,,,,,0.05882353
+kling-image-v4,Kling Image 4.0,Kuaishou Kling,image,image,img_2k,,,,,,,0.05882353
+kling-image-v4,Kling Image 4.0,Kuaishou Kling,image,image,img_4k,,,,,,,0.08823529
+kling-image-v4,Kling Image 4.0,Kuaishou Kling,image,image,img_8k,,,,,,,0.14705882
+kling-image-v4,Kling Image 4.0,Kuaishou Kling,image,image,input_reference,,,,,,,0.00294118
 kling-lip-sync,Kling Lip Sync,Kuaishou Kling,video,second,lip_sync,,,,,,,0.01470588
 kling-o1,Kling O1,Kuaishou Kling,video,second,1080p_silent_noref,,,,,,,0.11764706
 kling-o1,Kling O1,Kuaishou Kling,video,second,1080p_silent_ref,,,,,,,0.17647059
@@ -145,6 +149,8 @@ kling-v4,Kling 4.0,Kuaishou Kling,video,second,1080p_audio_noref,,,,,,,0.2205882
 kling-v4,Kling 4.0,Kuaishou Kling,video,second,1080p_silent_noref,,,,,,,0.22058824
 kling-v4,Kling 4.0,Kuaishou Kling,video,second,720p_audio_noref,,,,,,,0.14705882
 kling-v4,Kling 4.0,Kuaishou Kling,video,second,720p_silent_noref,,,,,,,0.14705882
+kling-v4-flash,Kling 4.0 Flash,Kuaishou Kling,video,second,720p_audio_noref,,,,,,,0.08823529
+kling-v4-flash,Kling 4.0 Flash,Kuaishou Kling,video,second,720p_silent_noref,,,,,,,0.08823529
 midjourney-niji-7,Midjourney Niji 7,Midjourney,image,image,img_1k,,,,,,,0.04411765
 midjourney-v7,Midjourney v7,Midjourney,image,image,img_1k,,,,,,,0.04411765
 midjourney-v8-1,Midjourney v8.1,Midjourney,image,image,img_1k,,,,,,,0.04411765
@@ -191,6 +197,7 @@ glm-5.2-us,GLM-5.2 (US),Zhipu GLM,chat,1M tokens,,1.1,0.275,3.851,,,,
 glm-5.3,GLM-5.3,Zhipu GLM,chat,1M tokens,,1.4,0.26,4.4,,,,
 glm-5.3-flash,GLM-5.3-Flash,Zhipu GLM,chat,1M tokens,,0.15,0.03,0.5,,,,
 glm-5.3-us,GLM-5.3 (US),Zhipu GLM,chat,1M tokens,,1.131,0.283,3.957,,,,
+glm-5.4,GLM-5.4,Zhipu GLM,chat,1M tokens,,1.4,0.26,4.4,,,,
 gpt-4.1,GPT 4.1,OpenAI GPT / Codex,chat,1M tokens,,2,0.5,8,272000,1,1,
 gpt-4.1-mini,GPT 4.1 Mini,OpenAI GPT / Codex,chat,1M tokens,,0.4,0.1,1.6,272000,1,1,
 gpt-4.1-nano,GPT 4.1 Nano,OpenAI GPT / Codex,chat,1M tokens,,0.1,0.025,0.4,272000,1,1,
@@ -240,6 +247,7 @@ hy4,Hy4,Tencent Hunyuan,chat,1M tokens,,0.8823529411764706,0.04411764705882353,2
 hy4-preview,Hy4 Preview,Tencent Hunyuan,chat,1M tokens,,0.8823529411764706,0.04411764705882353,2.6470588235294117,,,,
 kimi-k3,Kimi K3,Other,chat,1M tokens,,3,0.3,15,,,,
 kimi-k3.1-pro,Kimi K3.1 Pro,Other,chat,1M tokens,,2,0.2,10,,,,
+minimax-m4,MiniMax-M4,MiniMax,chat,1M tokens,,0.8,0.05,3.1,,,,
 muse-wonder-1.0,Muse Wonder 1.0,Other,chat,1M tokens,,4,0.2,20,,,,
 muse-wonder-full-1.0,Muse Wonder Full 1.0,Other,chat,1M tokens,,4,0.2,20,,,,
 qwen3.7-max,Qwen3.7 Max,Alibaba Qwen,chat,1M tokens,,1.7647058823529411,0.35294117647058826,5.294117647058823,,,,
@@ -311,6 +319,8 @@ dreamina-seedance-2-5-flash-261115,Seedance 2.5 Flash (Overseas),ByteDance Seeda
 dreamina-seedance-2-5-flash-261115,Seedance 2.5 Flash (Overseas),ByteDance Seedance,video,1M video tokens,720p_with_ref,,,,,,,4.3
 seedream-4-5,Seedream 4.5,ByteDance Seedream,image,image,gt_261w,,,,,,,0.04
 seedream-4-5,Seedream 4.5,ByteDance Seedream,image,image,le_261w,,,,,,,0.04
+seedream-5-0-flash,Seedream 5.0 Flash,ByteDance Seedream,image,image,gt_261w,,,,,,,0.018
+seedream-5-0-flash,Seedream 5.0 Flash,ByteDance Seedream,image,image,le_261w,,,,,,,0.018
 seedream-5-0-lite,Seedream 5.0 Lite,ByteDance Seedream,image,image,gt_261w,,,,,,,0.035
 seedream-5-0-lite,Seedream 5.0 Lite,ByteDance Seedream,image,image,le_261w,,,,,,,0.035
 seedream-5-0-pro,Seedream 5.0 Pro,ByteDance Seedream,image,image,gt_261w,,,,,,,0.09

@@ -1,10 +1,10 @@
 # LLM API Official List Prices
 
-**Data as of:** 2026-12-03 · **License:** data CC BY 4.0, scripts MIT · [How to cite](CITATION.cff)
+**Data as of:** 2026-12-04 · **License:** data CC BY 4.0, scripts MIT · [How to cite](CITATION.cff)
 
-A machine-readable dataset of official vendor list prices (USD) for 140+ text, image, video, and speech models in JSON and CSV.
+A machine-readable dataset of official vendor list prices (USD) for 160+ text, image, video, and speech models in JSON and CSV.
 
-Maintained by [HopBase](https://hop-base.com), an enterprise AI gateway that serves these models through one base URL. Everything here is in USD.
+Maintained by [HopBase](https://hop-base.com), an enterprise AI gateway that serves these models through one base URL ([model catalog](https://hop-base.com/models)). Everything here is in USD.
 
 - **Official list prices** come from the public endpoint `GET https://api.hop-base.com/api/v1/models/pricing` (no API key needed). It returns the official vendor list price benchmark for each model in the public catalog.
 - **Custom enterprise & account pricing** on HopBase is quoted per account against official vendor list prices — see [hop-base.com/pricing](https://hop-base.com/pricing) or contact sales@hop-base.com.
@@ -46,7 +46,7 @@ To cite the dataset, use [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite th
 
 ## Official list prices by model family
 
-Snapshot 2026-12-03, USD. Bucket names (resolution, audio, reference input) are the billing buckets returned by the source endpoint.
+Snapshot 2026-12-04, USD. Bucket names (resolution, audio, reference input) are the billing buckets returned by the source endpoint.
 
 ### Anthropic Claude
 
@@ -166,6 +166,7 @@ Snapshot 2026-12-03, USD. Bucket names (resolution, audio, reference input) are 
 
 | Model | Input | Cached input | Output | Unit | Also |
 | --- | --- | --- | --- | --- | --- |
+| `glm-5.4` | $1.4 | $0.26 | $4.4 | per 1M tokens |  |
 | `glm-5.3-us` | $1.131 | $0.283 | $3.957 | per 1M tokens |  |
 | `glm-5.3-flash` | $0.15 | $0.03 | $0.5 | per 1M tokens |  |
 | `glm-5.3` | $1.4 | $0.26 | $4.4 | per 1M tokens |  |
@@ -196,6 +197,7 @@ Snapshot 2026-12-03, USD. Bucket names (resolution, audio, reference input) are 
 | `seedream-5-5` | `gt_261w` $0.035, `input_reference` $0.008, `le_261w` $0.02 | per image |
 | `seedream-5-0-pro` | `gt_261w` $0.09, `input_reference` $0.003, `layer_gt_261w` $0.045, `layer_le_261w` $0.0225, `le_261w` $0.045 | per image |
 | `seedream-5-0-lite` | `gt_261w` $0.035, `le_261w` $0.035 | per image |
+| `seedream-5-0-flash` | `gt_261w` $0.018, `le_261w` $0.018 | per image |
 | `seedream-4-5` | `gt_261w` $0.04, `le_261w` $0.04 | per image |
 
 ### ByteDance Seedance
@@ -219,6 +221,7 @@ Snapshot 2026-12-03, USD. Bucket names (resolution, audio, reference input) are 
 
 | Model | Price by bucket | Unit |
 | --- | --- | --- |
+| `kling-v4-flash` | `720p_audio_noref` $0.08824, `720p_silent_noref` $0.08824 | per second |
 | `kling-v4` | `1080p_audio_noref` $0.2206, `1080p_silent_noref` $0.2206, `720p_audio_noref` $0.1471, `720p_silent_noref` $0.1471 | per second |
 | `kling-v3-turbo` | `1080p_voice_noref` $0.1471, `2k_voice_noref` $0.1765, `4k_voice_noref` $0.2118, `720p_voice_noref` $0.1176 | per second |
 | `kling-v3-omni` | `1080p_audio_noref` $0.1471, `1080p_silent_noref` $0.1176, `1080p_silent_ref` $0.1765, `2k_audio_noref` $0.1765, `2k_silent_noref` $0.1471, `2k_silent_ref` $0.2206, `4k_audio_noref` $0.4412, `4k_silent_noref` $0.4412, `720p_audio_noref` $0.1176, `720p_silent_noref` $0.08824, `720p_silent_ref` $0.1324 | per second |
@@ -232,6 +235,7 @@ Snapshot 2026-12-03, USD. Bucket names (resolution, audio, reference input) are 
 | `kling-v1-6` | `1080p_silent_noref` $0.1029, `2k_silent_noref` $0.1471, `4k_silent_noref` $0.2206, `720p_silent_noref` $0.05882, `multi_elements_1080p` $0.1471, `multi_elements_2k` $0.1765, `multi_elements_4k` $0.2118, `multi_elements_720p` $0.08824 | per second |
 | `kling-o1` | `1080p_silent_noref` $0.1176, `1080p_silent_ref` $0.1765, `2k_silent_noref` $0.1765, `2k_silent_ref` $0.2647, `4k_silent_noref` $0.2647, `4k_silent_ref` $0.3971, `720p_silent_noref` $0.08824, `720p_silent_ref` $0.1324 | per second |
 | `kling-lip-sync` | `lip_sync` $0.01471 | per second |
+| `kling-image-v4` | `img_2k` $0.05882, `img_4k` $0.08824, `img_8k` $0.1471, `input_reference` $0.002941 | per image |
 | `kling-image-v3-omni` | `img_1k` $0.02941, `img_2k` $0.02941, `img_4k` $0.05882 | per image |
 | `kling-image-v3` | `img_1k` $0.02941, `img_2k` $0.02941 | per image |
 | `kling-image-v2-1-multi-ref` | `img_1k` $0.05882, `img_2k` $0.07059 | per image |
@@ -256,6 +260,7 @@ Snapshot 2026-12-03, USD. Bucket names (resolution, audio, reference input) are 
 | --- | --- | --- | --- | --- | --- |
 | `speech-2.8-turbo` | $60 |  |  | per 1M billed characters |  |
 | `speech-2.8-hd` | $100 |  |  | per 1M billed characters |  |
+| `minimax-m4` | $0.8 | $0.05 | $3.1 | per 1M tokens |  |
 
 | Model | Price by bucket | Unit |
 | --- | --- | --- |

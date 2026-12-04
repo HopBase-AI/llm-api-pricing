@@ -7,11 +7,11 @@ authors:
     website: "https://hop-base.com"
 repository-code: "https://github.com/HopBase-AI/llm-api-pricing"
 url: "https://github.com/HopBase-AI/llm-api-pricing"
-abstract: "Machine-readable official vendor list prices (USD) for 140+ text, image, video, and speech models in JSON and CSV, maintained by HopBase."
+abstract: "Machine-readable official vendor list prices (USD) for 160+ text, image, video, and speech models in JSON and CSV, maintained by HopBase."
 keywords:
   - llm
   - pricing
   - ai-api
   - dataset
 license: CC-BY-4.0
-date-released: "2026-12-03"
+date-released: "2026-12-04"
