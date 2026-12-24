@@ -8,9 +8,18 @@ happyhorse-1.1-r2v,HappyHorse 1.1 Reference-to-Video,Alibaba Wan / HappyHorse,vi
 happyhorse-1.1-t2v,HappyHorse 1.1 Text-to-Video,Alibaba Wan / HappyHorse,video,second,1080p,,,,,,,0.17647059
 happyhorse-1.1-t2v,HappyHorse 1.1 Text-to-Video,Alibaba Wan / HappyHorse,video,second,480p,,,,,,,0.06617647
 happyhorse-1.1-t2v,HappyHorse 1.1 Text-to-Video,Alibaba Wan / HappyHorse,video,second,720p,,,,,,,0.13235294
+happywan,HappyWan Omni Reference Video,Alibaba Wan / HappyHorse,video,second,1080p,,,,,,,0.17647059
+happywan,HappyWan Omni Reference Video,Alibaba Wan / HappyHorse,video,second,480p,,,,,,,0.04411765
+happywan,HappyWan Omni Reference Video,Alibaba Wan / HappyHorse,video,second,720p,,,,,,,0.08823529
+happywan-prime,HappyWan Prime Omni Reference Video,Alibaba Wan / HappyHorse,video,second,1080p,,,,,,,0.26470588
+happywan-prime,HappyWan Prime Omni Reference Video,Alibaba Wan / HappyHorse,video,second,480p,,,,,,,0.06617647
+happywan-prime,HappyWan Prime Omni Reference Video,Alibaba Wan / HappyHorse,video,second,720p,,,,,,,0.13235294
 wan3.0-video,Wan 3.0 Omni Reference Video,Alibaba Wan / HappyHorse,video,second,1080p,,,,,,,0.17647059
 wan3.0-video,Wan 3.0 Omni Reference Video,Alibaba Wan / HappyHorse,video,second,480p,,,,,,,0.04411765
 wan3.0-video,Wan 3.0 Omni Reference Video,Alibaba Wan / HappyHorse,video,second,720p,,,,,,,0.08823529
+wan3.0-video-prime,Wan 3.0 Prime Omni Reference Video,Alibaba Wan / HappyHorse,video,second,1080p,,,,,,,0.26470588
+wan3.0-video-prime,Wan 3.0 Prime Omni Reference Video,Alibaba Wan / HappyHorse,video,second,480p,,,,,,,0.06617647
+wan3.0-video-prime,Wan 3.0 Prime Omni Reference Video,Alibaba Wan / HappyHorse,video,second,720p,,,,,,,0.13235294
 claude-fable-5,Claude Fable 5,Anthropic Claude,chat,1M tokens,,10,1,50,,,,
 claude-fable-5-1,Claude Fable 5.1,Anthropic Claude,chat,1M tokens,,10,0.25,50,,,,
 claude-fable-5-2,Claude Fable 5.2,Anthropic Claude,chat,1M tokens,,8,0.2,40,,,,
@@ -21,9 +30,11 @@ claude-opus-4-7,Claude Opus 4.7,Anthropic Claude,chat,1M tokens,,5,0.5,25,,,,
 claude-opus-4-8,Claude Opus 4.8,Anthropic Claude,chat,1M tokens,,5,0.5,25,,,,
 claude-opus-5,Claude Opus 5,Anthropic Claude,chat,1M tokens,,5,0.5,25,,,,
 claude-opus-5-5,Claude Opus 5.5,Anthropic Claude,chat,1M tokens,,4,0.2,20,,,,
+claude-opus-5-6,Claude Opus 5.6,Anthropic Claude,chat,1M tokens,,4,0.2,20,,,,
 claude-sonnet-4-6,Claude Sonnet 4.6,Anthropic Claude,chat,1M tokens,,3,0.3,15,,,,
 claude-sonnet-5,Claude Sonnet 5,Anthropic Claude,chat,1M tokens,,2,0.2,10,,,,
 claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic Claude,chat,1M tokens,,2,0.1,10,,,,
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic Claude,chat,1M tokens,,2,0.1,10,,,,
 gemini-2.5-flash,Gemini 2.5 Flash,Google Gemini,chat,1M tokens,,0.3,0.03,2.5,,,,
 gemini-2.5-flash-lite,Gemini 2.5 Flash Lite,Google Gemini,chat,1M tokens,,0.1,0.01,0.4,,,,
 gemini-2.5-pro,Gemini 2.5 Pro,Google Gemini,chat,1M tokens,,1.25,0.125,10,,,,
@@ -44,6 +55,7 @@ gemini-3.1-pro-preview-customtools,Gemini 3.1 Pro Preview (Custom Tools),Google 
 gemini-3.5-flash,Gemini 3.5 Flash,Google Gemini,chat,1M tokens,,1.5,0.15,9,,,,
 gemini-3.5-flash-lite,Gemini 3.5 Flash Lite,Google Gemini,chat,1M tokens,,0.3,0.03,2.5,,,,
 gemini-3.6-flash,Gemini 3.6 Flash,Google Gemini,chat,1M tokens,,0.75,0.075,3.75,,,,
+gemini-3.7-flash,Gemini 3.7 Flash,Google Gemini,chat,1M tokens,,0.75,0.075,3.75,,,,
 gemini-3.8-flash,Gemini 3.8 Flash,Google Gemini,chat,1M tokens,,0.75,0.075,3.75,,,,
 gemini-4-argon,Gemini 4 Argon,Google Gemini,chat,1M tokens,,4,0.2,20,,,,
 gemini-4-carbon,Gemini 4 Carbon,Google Gemini,chat,1M tokens,,4,0.2,20,,,,
@@ -53,6 +65,11 @@ gemini-nano-banana-2.1,Nano Banana 2.1,Google Gemini,image,1M tokens,,1.5,0.075,
 gemini-nano-banana-2.1,Nano Banana 2.1,Google Gemini,image,image,1k,,,,,,,0.0336
 gemini-nano-banana-2.1,Nano Banana 2.1,Google Gemini,image,image,2k,,,,,,,0.0504
 gemini-nano-banana-2.1,Nano Banana 2.1,Google Gemini,image,image,4k,,,,,,,0.1134
+gemini-nano-banana-3,Nano Banana 3,Google Gemini,image,1M tokens,,1.5,0.075,30,,,,
+gemini-nano-banana-3,Nano Banana 3,Google Gemini,image,image,1k,,,,,,,0.0336
+gemini-nano-banana-3,Nano Banana 3,Google Gemini,image,image,2k,,,,,,,0.0504
+gemini-nano-banana-3,Nano Banana 3,Google Gemini,image,image,4k,,,,,,,0.1134
+gemini-nano-banana-3,Nano Banana 3,Google Gemini,image,image,8k,,,,,,,0.3402
 kling-avatar,Kling Avatar,Kuaishou Kling,video,second,avatar_1080p,,,,,,,0.11764706
 kling-avatar,Kling Avatar,Kuaishou Kling,video,second,avatar_720p,,,,,,,0.05882353
 kling-image-expand,Kling Outpainting,Kuaishou Kling,image,image,img_1k,,,,,,,0.02941176
@@ -83,6 +100,10 @@ kling-o1,Kling O1,Kuaishou Kling,video,second,4k_silent_noref,,,,,,,0.26470588
 kling-o1,Kling O1,Kuaishou Kling,video,second,4k_silent_ref,,,,,,,0.39705882
 kling-o1,Kling O1,Kuaishou Kling,video,second,720p_silent_noref,,,,,,,0.08823529
 kling-o1,Kling O1,Kuaishou Kling,video,second,720p_silent_ref,,,,,,,0.13235294
+kling-o1,Kling O1,Kuaishou Kling,video,second,multi_elements_1080p,,,,,,,0.17647059
+kling-o1,Kling O1,Kuaishou Kling,video,second,multi_elements_2k,,,,,,,0.26470588
+kling-o1,Kling O1,Kuaishou Kling,video,second,multi_elements_4k,,,,,,,0.39705882
+kling-o1,Kling O1,Kuaishou Kling,video,second,multi_elements_720p,,,,,,,0.13235294
 kling-v1-6,Kling 1.6,Kuaishou Kling,video,second,1080p_silent_noref,,,,,,,0.10294118
 kling-v1-6,Kling 1.6,Kuaishou Kling,video,second,2k_silent_noref,,,,,,,0.14705882
 kling-v1-6,Kling 1.6,Kuaishou Kling,video,second,4k_silent_noref,,,,,,,0.22058824
@@ -131,16 +152,22 @@ kling-v3-motion-control,Kling 3.0 Motion Control,Kuaishou Kling,video,second,mot
 kling-v3-motion-control,Kling 3.0 Motion Control,Kuaishou Kling,video,second,motion_control_4k,,,,,,,0.39705882
 kling-v3-motion-control,Kling 3.0 Motion Control,Kuaishou Kling,video,second,motion_control_720p,,,,,,,0.13235294
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,1080p_audio_noref,,,,,,,0.14705882
+kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,1080p_audio_ref,,,,,,,0.17647059
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,1080p_silent_noref,,,,,,,0.11764706
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,1080p_silent_ref,,,,,,,0.17647059
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,2k_audio_noref,,,,,,,0.17647059
+kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,2k_audio_ref,,,,,,,0.22058824
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,2k_silent_noref,,,,,,,0.14705882
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,2k_silent_ref,,,,,,,0.22058824
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,4k_audio_noref,,,,,,,0.44117647
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,4k_silent_noref,,,,,,,0.44117647
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,720p_audio_noref,,,,,,,0.11764706
+kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,720p_audio_ref,,,,,,,0.13235294
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,720p_silent_noref,,,,,,,0.08823529
 kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,720p_silent_ref,,,,,,,0.13235294
+kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,multi_elements_1080p,,,,,,,0.17647059
+kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,multi_elements_2k,,,,,,,0.22058824
+kling-v3-omni,Kling 3.0 Omni,Kuaishou Kling,video,second,multi_elements_720p,,,,,,,0.13235294
 kling-v3-turbo,Kling 3.0 Turbo,Kuaishou Kling,video,second,1080p_voice_noref,,,,,,,0.14705882
 kling-v3-turbo,Kling 3.0 Turbo,Kuaishou Kling,video,second,2k_voice_noref,,,,,,,0.17647059
 kling-v3-turbo,Kling 3.0 Turbo,Kuaishou Kling,video,second,4k_voice_noref,,,,,,,0.21176471
@@ -149,6 +176,10 @@ kling-v4,Kling 4.0,Kuaishou Kling,video,second,1080p_audio_noref,,,,,,,0.2205882
 kling-v4,Kling 4.0,Kuaishou Kling,video,second,1080p_silent_noref,,,,,,,0.22058824
 kling-v4,Kling 4.0,Kuaishou Kling,video,second,720p_audio_noref,,,,,,,0.14705882
 kling-v4,Kling 4.0,Kuaishou Kling,video,second,720p_silent_noref,,,,,,,0.14705882
+kling-v4-5-preview,Kling 4.5 Preview,Kuaishou Kling,video,second,1080p_audio_noref,,,,,,,0.22058824
+kling-v4-5-preview,Kling 4.5 Preview,Kuaishou Kling,video,second,1080p_silent_noref,,,,,,,0.22058824
+kling-v4-5-preview,Kling 4.5 Preview,Kuaishou Kling,video,second,480p_audio_noref,,,,,,,0.05882353
+kling-v4-5-preview,Kling 4.5 Preview,Kuaishou Kling,video,second,480p_silent_noref,,,,,,,0.05882353
 kling-v4-flash,Kling 4.0 Flash,Kuaishou Kling,video,second,720p_audio_noref,,,,,,,0.08823529
 kling-v4-flash,Kling 4.0 Flash,Kuaishou Kling,video,second,720p_silent_noref,,,,,,,0.08823529
 midjourney-niji-7,Midjourney Niji 7,Midjourney,image,image,img_1k,,,,,,,0.04411765
@@ -174,11 +205,13 @@ speech-2.8-turbo,MiniMax Speech 2.8 Turbo,MiniMax,audio,1M billed characters,,60
 codex-auto-review,Codex Auto Review (GPT-5.3-Codex),OpenAI GPT / Codex,chat,1M tokens,,1.75,0.175,14,,,,
 deepseek-v4-flash-202605,DeepSeek V4 Flash,DeepSeek,chat,1M tokens,,0.44,0.014,1.32,,,,
 deepseek-v4-flash-us,DeepSeek V4 Flash (US),DeepSeek,chat,1M tokens,,0.424,0.042,1.272,,,,
+deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,1M tokens,,1.3235294117647058,0.04411764705882353,3.9705882352941178,,,,
 deepseek-v4-pro-202606,DeepSeek V4 Pro,DeepSeek,chat,1M tokens,,1.32,0.044,3.96,,,,
 deepseek-v4-pro-us,DeepSeek V4 Pro (US),DeepSeek,chat,1M tokens,,1.272,0.127,3.816,,,,
 deepseek-v4.1-flash,DeepSeek V4.1 Flash,DeepSeek,chat,1M tokens,,0.29411764705882354,0.0058823529411764705,1.1764705882352942,,,,
 deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,DeepSeek,chat,1M tokens,,0.29411764705882354,0.0058823529411764705,1.1764705882352942,,,,
 deepseek-v4.1-flash-1017-sg,DeepSeek V4.1 Flash 1017 (SG),DeepSeek,chat,1M tokens,,0.29411764705882354,0.0058823529411764705,1.1764705882352942,,,,
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,DeepSeek,chat,1M tokens,,0.29411764705882354,0.0058823529411764705,1.1764705882352942,,,,
 deepseek-v4.1-flash-us,DeepSeek V4.1 Flash (US),DeepSeek,chat,1M tokens,,0.283,0.028,1.131,,,,
 doubao-seed-2-0-mini-260428,Doubao Seed 2.0 Mini,Other,chat,1M tokens,,0.029412,0.005882,0.294118,32768,2,2,
 doubao-seed-2-1-lite-260915,Doubao Seed 2.1 Lite,Other,chat,1M tokens,,0.117647,0.023529,0.397059,,,,
@@ -224,6 +257,7 @@ gpt-6.1-sol,GPT-6.1 Sol,OpenAI GPT / Codex,chat,1M tokens,,2,0.1,10,272000,2,1.5
 gpt-6.1-terra,GPT-6.1 Terra,OpenAI GPT / Codex,chat,1M tokens,,1,0.05,5,272000,2,1.5,
 gpt-6.2-astra,GPT-6.2 Astra,OpenAI GPT / Codex,chat,1M tokens,,8,0.4,40,272000,2,1.5,
 gpt-6.2-sol,GPT-6.2 Sol,OpenAI GPT / Codex,chat,1M tokens,,2,0.1,10,272000,2,1.5,
+gpt-6.3-astra,GPT-6.3 Astra,OpenAI GPT / Codex,chat,1M tokens,,8,0.4,40,272000,2,1.5,
 gpt-image-2,GPT Image 2,OpenAI Image,image,1M tokens,,5,0.5,30,,,,
 gpt-image-2.5-flare,GPT Image 2.5 Flare,OpenAI Image,image,1M tokens,,5,1.25,30,,,,
 gpt-image-2.5-sunburst,GPT Image 2.5 Sunburst,OpenAI Image,image,1M tokens,,5,1.25,30,,,,
