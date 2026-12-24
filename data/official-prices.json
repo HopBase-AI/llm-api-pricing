@@ -1,7 +1,7 @@
 {
   "description": "Official list prices (USD) for models in the HopBase public catalog.",
   "source": "https://api.hop-base.com/api/v1/models/pricing",
-  "fetched_at": "2026-12-04T03:27:31.412Z",
+  "fetched_at": "2026-12-23T15:37:12.065Z",
   "currency": "USD",
   "models": [
     {
@@ -47,6 +47,34 @@
       }
     },
     {
+      "id": "happywan",
+      "name": "HappyWan Omni Reference Video",
+      "family": "Alibaba Wan / HappyHorse",
+      "category": "video",
+      "unit": "second",
+      "official": {
+        "video_tokens": {
+          "1080p": 0.17647059,
+          "480p": 0.04411765,
+          "720p": 0.08823529
+        }
+      }
+    },
+    {
+      "id": "happywan-prime",
+      "name": "HappyWan Prime Omni Reference Video",
+      "family": "Alibaba Wan / HappyHorse",
+      "category": "video",
+      "unit": "second",
+      "official": {
+        "video_tokens": {
+          "1080p": 0.26470588,
+          "480p": 0.06617647,
+          "720p": 0.13235294
+        }
+      }
+    },
+    {
       "id": "wan3.0-video",
       "name": "Wan 3.0 Omni Reference Video",
       "family": "Alibaba Wan / HappyHorse",
@@ -57,6 +85,20 @@
           "1080p": 0.17647059,
           "480p": 0.04411765,
           "720p": 0.08823529
+        }
+      }
+    },
+    {
+      "id": "wan3.0-video-prime",
+      "name": "Wan 3.0 Prime Omni Reference Video",
+      "family": "Alibaba Wan / HappyHorse",
+      "category": "video",
+      "unit": "second",
+      "official": {
+        "video_tokens": {
+          "1080p": 0.26470588,
+          "480p": 0.06617647,
+          "720p": 0.13235294
         }
       }
     },
@@ -181,6 +223,18 @@
       }
     },
     {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "family": "Anthropic Claude",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 4,
+        "cached_input": 0.2,
+        "output": 20
+      }
+    },
+    {
       "id": "claude-sonnet-4-6",
       "name": "Claude Sonnet 4.6",
       "family": "Anthropic Claude",
@@ -207,6 +261,18 @@
     {
       "id": "claude-sonnet-5-5",
       "name": "Claude Sonnet 5.5",
+      "family": "Anthropic Claude",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 2,
+        "cached_input": 0.1,
+        "output": 10
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
       "family": "Anthropic Claude",
       "category": "chat",
       "unit": "1M tokens",
@@ -409,6 +475,18 @@
       }
     },
     {
+      "id": "gemini-3.7-flash",
+      "name": "Gemini 3.7 Flash",
+      "family": "Google Gemini",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 0.75,
+        "cached_input": 0.075,
+        "output": 3.75
+      }
+    },
+    {
       "id": "gemini-3.8-flash",
       "name": "Gemini 3.8 Flash",
       "family": "Google Gemini",
@@ -482,6 +560,24 @@
           "1k": 0.0336,
           "2k": 0.0504,
           "4k": 0.1134
+        }
+      }
+    },
+    {
+      "id": "gemini-nano-banana-3",
+      "name": "Nano Banana 3",
+      "family": "Google Gemini",
+      "category": "image",
+      "unit": "1M tokens",
+      "official": {
+        "input": 1.5,
+        "cached_input": 0.075,
+        "output": 30,
+        "image": {
+          "1k": 0.0336,
+          "2k": 0.0504,
+          "4k": 0.1134,
+          "8k": 0.3402
         }
       }
     },
@@ -632,7 +728,11 @@
           "4k_silent_noref": 0.26470588,
           "4k_silent_ref": 0.39705882,
           "720p_silent_noref": 0.08823529,
-          "720p_silent_ref": 0.13235294
+          "720p_silent_ref": 0.13235294,
+          "multi_elements_1080p": 0.17647059,
+          "multi_elements_2k": 0.26470588,
+          "multi_elements_4k": 0.39705882,
+          "multi_elements_720p": 0.13235294
         }
       }
     },
@@ -780,16 +880,22 @@
       "official": {
         "video_tokens": {
           "1080p_audio_noref": 0.14705882,
+          "1080p_audio_ref": 0.17647059,
           "1080p_silent_noref": 0.11764706,
           "1080p_silent_ref": 0.17647059,
           "2k_audio_noref": 0.17647059,
+          "2k_audio_ref": 0.22058824,
           "2k_silent_noref": 0.14705882,
           "2k_silent_ref": 0.22058824,
           "4k_audio_noref": 0.44117647,
           "4k_silent_noref": 0.44117647,
           "720p_audio_noref": 0.11764706,
+          "720p_audio_ref": 0.13235294,
           "720p_silent_noref": 0.08823529,
-          "720p_silent_ref": 0.13235294
+          "720p_silent_ref": 0.13235294,
+          "multi_elements_1080p": 0.17647059,
+          "multi_elements_2k": 0.22058824,
+          "multi_elements_720p": 0.13235294
         }
       }
     },
@@ -820,6 +926,21 @@
           "1080p_silent_noref": 0.22058824,
           "720p_audio_noref": 0.14705882,
           "720p_silent_noref": 0.14705882
+        }
+      }
+    },
+    {
+      "id": "kling-v4-5-preview",
+      "name": "Kling 4.5 Preview",
+      "family": "Kuaishou Kling",
+      "category": "video",
+      "unit": "second",
+      "official": {
+        "video_tokens": {
+          "1080p_audio_noref": 0.22058824,
+          "1080p_silent_noref": 0.22058824,
+          "480p_audio_noref": 0.05882353,
+          "480p_silent_noref": 0.05882353
         }
       }
     },
@@ -999,6 +1120,18 @@
       }
     },
     {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "family": "DeepSeek",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 1.3235294117647058,
+        "cached_input": 0.04411764705882353,
+        "output": 3.9705882352941178
+      }
+    },
+    {
       "id": "deepseek-v4-pro-202606",
       "name": "DeepSeek V4 Pro",
       "family": "DeepSeek",
@@ -1049,6 +1182,18 @@
     {
       "id": "deepseek-v4.1-flash-1017-sg",
       "name": "DeepSeek V4.1 Flash 1017 (SG)",
+      "family": "DeepSeek",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 0.29411764705882354,
+        "cached_input": 0.0058823529411764705,
+        "output": 1.1764705882352942
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
       "family": "DeepSeek",
       "category": "chat",
       "unit": "1M tokens",
@@ -1711,6 +1856,24 @@
         "input": 2,
         "cached_input": 0.1,
         "output": 10,
+        "long_context": {
+          "threshold": 272000,
+          "input_multiplier": 2,
+          "cached_multiplier": 2,
+          "output_multiplier": 1.5
+        }
+      }
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "family": "OpenAI GPT / Codex",
+      "category": "chat",
+      "unit": "1M tokens",
+      "official": {
+        "input": 8,
+        "cached_input": 0.4,
+        "output": 40,
         "long_context": {
           "threshold": 272000,
           "input_multiplier": 2,
